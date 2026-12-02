@@ -9,11 +9,11 @@ config:
       all: "{name}/{version}/{hash:7}"
 
 mirrors:
-  scratch: # on secretariat
-    url: /scratch/celeritas/buildcache
-    binary: true
-    signed: false
-    autopush: false
+  #scratch: # on secretariat
+  #  url: /scratch/celeritas/buildcache
+  #  binary: true
+  #  signed: false
+  #  autopush: false
   projects:
     url: /auto/projects/celeritas/cache/spack-binary
     binary: true
