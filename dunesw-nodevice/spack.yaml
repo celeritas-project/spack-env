@@ -1,9 +1,9 @@
 spack:
   include:
     - include/excl.yaml
-    - include/reqs-fnal-ci.yaml
     - include/reqs-nodevice.yaml
     - include/reqs-celer.yaml
+    - include/reqs-fnal-ci.yaml
     - include/prefs-hep-nogui.yaml
     - include/ext-ubunutu24.yaml
 
