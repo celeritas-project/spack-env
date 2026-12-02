@@ -1,10 +1,13 @@
 packages:
+  arborx:
+    require:
+      - "~mpi"
   boost:
     require:
-      - "+random"
+      - "+random ~mpi"
   cabana:
     require:
-      - "+arborx"
+      - "+arborx ~mpi"
   hepmc3:
     require:
       - "+rootio +python"
