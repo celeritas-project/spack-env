@@ -33,6 +33,12 @@ repos:
     git: https://github.com/sethrj-bot/artdaq-spack.git
     destination: /auto/projects/celeritas/repos/artdaq-spack
     commit: 956c699140b6fae58ba01ec02b17d1cc3a146c95 # sethrj-bot celeritas-gcc13
+  # fcl-only stubs for dunesw/dunerec/dunedataprep (no reco dependency chain)
+  dunesw_stubs:
+    git: https://github.com/sethrj-bot/dunesw-stubs.git
+    commit: c0f4e184084bf02b841b4c2b0fa082a373d77709 # sethrj-bot main
+    paths: [spack_repo/dunesw_stubs]
+    destination: /auto/projects/celeritas/repos/dunesw-stubs
   builtin:
     commit: 40e476f10a712de643817d1cb2ba7ffaefd3231d # pandora updates
 
@@ -72,7 +78,7 @@ definitions:
       - larg4
         #- larrecodnn
       - larsim
-  - specs_dune:
+  - specs_dune_sim:
       #- duneana
       #- duneanaobj
       #- dunecalib
@@ -83,9 +89,11 @@ definitions:
       #- dunepdlegacy
       #- duneprototypes
       #- dunereco
+      - dunereco-stub
+      - dunedataprep-stub
       - dunesim
       #- protoduneana
-      #- dunesw
+      - dunesw-stub
 
 packages:
   boost:
@@ -144,6 +152,7 @@ packages:
   dunereco: # dune-release-configs:37
     require: # dune-release-configs:38
       - "@10.31.00d00" # dune-release-configs:39
+      - ~tensorflow
   dunesim: # dune-release-configs:40
     require: # dune-release-configs:41
       - "@10.31.00d00" # dune-release-configs:42
