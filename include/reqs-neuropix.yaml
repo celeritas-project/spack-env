@@ -1,16 +1,16 @@
 packages:
   arborx:
     require:
-      - "~mpi"
-  boost:
-    require:
-      - "+random ~mpi"
+      - "+mpi"
   cabana:
     require:
-      - "+arborx ~mpi"
+      - "+arborx +mpi +hdf5"
   hepmc3:
     require:
       - "+rootio +python"
+  hdf5:
+    variants:
+      - "+mpi"
   root:
     require:
       - "+geom +math"
