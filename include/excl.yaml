@@ -52,7 +52,6 @@ packages:
     require:
       - cxxstd=20
       - target=x86_64_v3
-      - ~mpi
     prefer:
       - cxxstd=20
       - target=x86_64_v3
@@ -61,6 +60,7 @@ packages:
       - generator=ninja
       - cxxstd=20
     providers:
+      mpi: ["openmpi"]
       zlib-api: ["zlib-ng+compat"]
 
   # Compilers
@@ -73,6 +73,11 @@ packages:
   fortran:
     require:
       - "gcc@13.3.0"
+
+  # Try not to use fortran
+  openmpi:
+    variants:
+      - "~fortran"
 
   # CUDA compatible with V100 and newer
   cuda:

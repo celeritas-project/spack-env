@@ -11,6 +11,9 @@ packages:
   covfie:
     require:
       - ~cuda ~rocm
+  kokkos:
+    require:
+      - ~cuda ~rocm +openmp
   vecgeom:
     require:
       - ~cuda
