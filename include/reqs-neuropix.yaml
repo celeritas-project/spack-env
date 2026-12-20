@@ -2,6 +2,9 @@ packages:
   arborx:
     require:
       - "+mpi"
+  boost:
+    require:
+      - "+random"
   cabana:
     require:
       - "+arborx +mpi +hdf5"
