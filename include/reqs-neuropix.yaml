@@ -1,19 +1,25 @@
 packages:
   arborx:
     require:
-      - "~mpi"
+      - "+mpi"
   boost:
     require:
-      - "+random ~mpi"
+      - "+random"
   cabana:
     require:
-      - "+arborx ~mpi"
+      - "+arborx +mpi +hdf5"
   hepmc3:
     require:
       - "+rootio +python"
+  hdf5:
+    require:
+      - "+mpi"
   root:
     require:
       - "+geom +math"
+repos:
+  builtin:
+    commit: 212d64d0e615e2ec7964c725b7d0ab79c5b0c090 # cabana updates
 
 definitions:
   - specs_allpix:
