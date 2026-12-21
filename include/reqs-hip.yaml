@@ -17,4 +17,4 @@ packages:
       - +rocm amdgpu_target=gfx90a,gfx942
   vecgeom:
     require:
-      - ~cuda
+      - +rocm amdgpu_target=gfx90a,gfx942

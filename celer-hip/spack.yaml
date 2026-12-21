@@ -6,6 +6,21 @@ spack:
     - include/prefs-hep-nogui.yaml
     - include/ext-ubunutu24.yaml
 
+  # Override compiler to prefer rather than require, since vecgeom
+  # requires llvm-amdgpu (aka rocmcc)
+  packages:
+    c:
+      require:: []
+      prefer:
+        - "gcc@13.3.0"
+    cxx:
+      require:: []
+      prefer:
+        - "gcc@13.3.0"
+
+  concretizer:
+    compiler_mixing: true
+
   view:
     default:
       root: /auto/projects/celeritas/view/hip
@@ -15,3 +30,4 @@ spack:
     - $specs_celer_lib
     - $specs_excl_util
     - hip+rocm
+    - vecgeom +rocm amdgpu_target=gfx90a,gfx942
