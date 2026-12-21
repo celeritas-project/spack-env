@@ -28,6 +28,6 @@ spack:
   specs:
     - $specs_celer_dev
     - $specs_celer_lib
+    - $specs_celer_hip
     - $specs_excl_util
-    - hip+rocm
     - vecgeom +rocm amdgpu_target=gfx90a,gfx942
