@@ -36,6 +36,7 @@ definitions:
       - gh
       - libtree
       - jq
+      - py-pre-commit
 
   - specs_excl_ana:
       - py-uproot
